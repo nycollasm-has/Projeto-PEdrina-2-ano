@@ -1,0 +1,468 @@
+
+:root {
+    --azul-logo: #1414ff;
+    --azul-botao: #5560e6;
+    --azul-hover: #3f49c9;
+    --azul-borda: #1a5cff;
+    --preto: #000;
+    --texto: #111;
+    --painel: #fff;
+    --cartao: #f5f5f7;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", Arial, sans-serif;
+    background: #fff;
+    color: var(--texto);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+    padding: 0 6.5% 60px;
+}
+
+/* Cabeçalho */
+
+header {
+    height: 100px;
+    padding: 0 6.5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-family: "Rozha One", Georgia, serif;
+    font-size: 30px;
+    color: var(--preto);
+    text-decoration: none;
+}
+
+.logo .azul {
+    color: var(--azul-logo);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+nav a {
+    color: var(--texto);
+    text-decoration: none;
+    font-size: 14px;
+    padding: 9px 26px;
+    border: 2px solid transparent;
+    border-radius: 6px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+nav a.ativo {
+    background: #000;
+    color: #fff;
+    border-color: var(--azul-borda);
+}
+
+/* Botões */
+
+.botao {
+    display: inline-block;
+    padding: 12px 26px;
+    font-family: "Inter", Arial, sans-serif;
+    font-size: 15px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 6px;
+    border: 1px solid transparent;
+    cursor: pointer;
+}
+
+.botao-primario {
+    background: var(--azul-botao);
+    color: #fff;
+}
+
+.botao-primario:hover {
+    background: var(--azul-hover);
+}
+
+.botao-contorno {
+    background: #fff;
+    color: var(--texto);
+    border-color: #000;
+}
+
+.botao-contorno:hover {
+    background: #000;
+    color: #fff;
+}
+
+/* Página inicial */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    min-height: 510px;
+}
+
+.hero-texto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+.hero-texto h1 {
+    font-family: "Rozha One", Georgia, serif;
+    font-size: clamp(40px, 5vw, 58px);
+    font-weight: 400;
+    line-height: 1.08;
+    margin-bottom: 36px;
+}
+
+.hero-texto p {
+    font-size: 15px;
+    line-height: 1.55;
+    max-width: 420px;
+}
+
+.hero-botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-top: 100px;
+}
+
+.hero-imagem {
+    background: var(--painel);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+}
+
+.hero-imagem img {
+    width: 100%;
+    max-width: 330px;
+    max-height: 430px;
+    object-fit: contain;
+}
+
+/* Destaques e celulares */
+
+.secao {
+    padding-top: 70px;
+}
+
+.secao h2,
+.titulo-pagina {
+    font-family: "Rozha One", Georgia, serif;
+    font-size: clamp(30px, 4vw, 40px);
+    font-weight: 400;
+    margin-bottom: 12px;
+}
+
+.subtitulo {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
+
+.grade {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.cartao {
+    background: var(--cartao);
+    border-radius: 12px;
+    padding: 28px 24px;
+    text-align: center;
+}
+
+.cartao .foto {
+    background: #fff;
+    border-radius: 8px;
+    height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.cartao img {
+    max-width: 75%;
+    max-height: 190px;
+    object-fit: contain;
+}
+
+.cartao h3 {
+    font-family: "Rozha One", Georgia, serif;
+    font-size: 22px;
+    font-weight: 400;
+    margin-bottom: 6px;
+}
+
+.cartao .preco {
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.centralizado {
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* Detalhes do celular */
+
+.voltar {
+    display: inline-block;
+    margin: 10px 0 25px;
+    color: var(--texto);
+    font-size: 14px;
+}
+
+.produto {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.produto .foto {
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    min-height: 460px;
+}
+
+.produto .foto img {
+    width: 100%;
+    max-width: 330px;
+    max-height: 400px;
+    object-fit: contain;
+}
+
+.produto h1 {
+    font-family: "Rozha One", Georgia, serif;
+    font-size: clamp(32px, 4vw, 44px);
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+.estrelas {
+    letter-spacing: 3px;
+    margin-bottom: 14px;
+}
+
+.produto .preco-grande {
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.produto .parcelas {
+    font-size: 14px;
+    margin: 4px 0 26px;
+}
+
+.produto h3 {
+    font-family: "Archivo Narrow", Arial, sans-serif;
+    font-size: 15px;
+    margin: 18px 0 10px;
+}
+
+.opcoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.opcoes label {
+    position: relative;
+    cursor: pointer;
+}
+
+.opcoes input {
+    position: absolute;
+    opacity: 0;
+    inset: 0;
+}
+
+.opcoes span {
+    display: inline-block;
+    padding: 9px 22px;
+    border: 1px solid #000;
+    border-radius: 6px;
+    font-size: 14px;
+    background: #fff;
+}
+
+.opcoes input:checked + span {
+    background: #000;
+    color: #fff;
+    border-color: var(--azul-borda);
+    box-shadow: 0 0 0 1px var(--azul-borda);
+}
+
+.produto .botao {
+    margin-top: 30px;
+}
+
+.descricao {
+    margin-top: 50px;
+    padding: 30px;
+    background: var(--cartao);
+    border-radius: 12px;
+}
+
+.descricao h2 {
+    font-family: "Rozha One", Georgia, serif;
+    font-size: 26px;
+    font-weight: 400;
+    margin-bottom: 14px;
+}
+
+.descricao p {
+    line-height: 1.6;
+    margin-bottom: 10px;
+    max-width: 70ch;
+}
+
+/* Rodapé */
+
+footer {
+    background: #000;
+    color: #fff;
+    padding: 28px 6.5%;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.rodape-marca strong {
+    display: block;
+    font-family: "Archivo Narrow", Arial, sans-serif;
+    font-size: 20px;
+    margin-bottom: 4px;
+}
+
+.rodape-marca span {
+    font-family: "Lora", Georgia, serif;
+    font-size: 13px;
+}
+
+footer h4 {
+    font-family: "Archivo Narrow", Arial, sans-serif;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+footer ul {
+    list-style: none;
+}
+
+footer li {
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+footer a {
+    color: #fff;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.redes {
+    display: flex;
+    gap: 14px;
+}
+
+.redes a {
+    width: 26px;
+    height: 26px;
+    border: 1.5px solid #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.redes svg {
+    width: 14px;
+    height: 14px;
+    fill: none;
+    stroke: #fff;
+    stroke-width: 1.8;
+}
+
+.copyright {
+    font-size: 10px;
+    align-self: end;
+    font-family: "Archivo Narrow", Arial, sans-serif;
+}
+
+/* Ajustes para telas menores */
+
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+        justify-content: center;
+        gap: 12px;
+        height: auto;
+        padding: 22px 6.5%;
+    }
+
+    .hero,
+    .produto {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-botoes {
+        margin-top: 40px;
+    }
+
+    .grade {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    footer {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .rodape-marca,
+    .copyright {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 560px) {
+    .grade {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        grid-template-columns: 1fr;
+    }
+}
