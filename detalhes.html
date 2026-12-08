@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -30,7 +31,7 @@
             </div>
 
             <div>
-                <h1>Zipphone 45</h1>
+                <h1 id="nomeProduto">Zipphone 45</h1>
                 <p class="estrelas" aria-label="5 de 5 estrelas">★★★★★</p>
                 <p class="preco-grande">R$ 5.249,99</p>
                 <p class="parcelas">Em até 12 vezes sem juros.</p>
@@ -49,8 +50,17 @@
                     <label><input type="radio" name="armazenamento" value="256gb"><span>256 GB</span></label>
                 </div>
 
-                <button class="botao botao-primario" type="button">Adicionar ao carrinho</button>
+                <button class="botao botao-primario" type="button" id="btnCarrinho">
+                    Adicionar ao carrinho
+                </button>
+
+                <div class="carrinho">
+                    <h3>Meu carrinho</h3>
+                    <p id="totalCarrinho">Carrinho vazio</p>
+                    <ul id="listaCarrinho"></ul>
+                </div>
             </div>
+
         </section>
 
         <section class="descricao">
@@ -103,5 +113,6 @@
         <p class="copyright">© 2026 Zipphone. Todos os direitos reservados</p>
     </footer>
 
+    <script src="js/script.js"></script>
 </body>
 </html>

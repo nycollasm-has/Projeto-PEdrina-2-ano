@@ -30,7 +30,7 @@ main {
     padding: 0 6.5% 60px;
 }
 
-/* Cabeçalho */
+
 
 header {
     height: 100px;
@@ -76,7 +76,7 @@ nav a.ativo {
     border-color: var(--azul-borda);
 }
 
-/* Botões */
+
 
 .botao {
     display: inline-block;
@@ -110,7 +110,6 @@ nav a.ativo {
     color: #fff;
 }
 
-/* Página inicial */
 
 .hero {
     display: grid;
@@ -162,7 +161,7 @@ nav a.ativo {
     object-fit: contain;
 }
 
-/* Destaques e celulares */
+
 
 .secao {
     padding-top: 70px;
@@ -229,7 +228,6 @@ nav a.ativo {
     margin-top: 40px;
 }
 
-/* Detalhes do celular */
 
 .voltar {
     display: inline-block;
@@ -346,8 +344,6 @@ nav a.ativo {
     max-width: 70ch;
 }
 
-/* Rodapé */
-
 footer {
     background: #000;
     color: #fff;
@@ -423,7 +419,7 @@ footer a:hover {
     font-family: "Archivo Narrow", Arial, sans-serif;
 }
 
-/* Ajustes para telas menores */
+
 
 @media (max-width: 900px) {
     header {
